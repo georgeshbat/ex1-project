@@ -7,7 +7,7 @@ Date:
 09.05.2026
 
 GitHub:
-https://github.com/georgeshbat/ex1B-profile-json
+https://github.com/georgeshbat/ex1-project
 
 Description:
 This file is the Node.js server file.
