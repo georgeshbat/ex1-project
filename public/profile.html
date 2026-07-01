@@ -1,0 +1,86 @@
+<!--
+Submitted by:
+דניאל עיסא
+גורג שבאט
+
+Date:
+09.05.2026
+
+Description:
+This file is a static HTML template for the profile page.
+The data is inserted dynamically by public/profile.js after it receives
+JSON data from the Node.js server.
+
+AI usage:
+AI was used to help organize the code and add explanatory comments.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Rammetto+One&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+  <main class="page">
+    <header class="top-area">
+      <div id="banner" class="banner"></div>
+
+      <img
+        id="avatar"
+        class="avatar"
+        src=""
+        alt="Profile picture"
+      >
+
+      <section class="intro card">
+        <h1 id="profileTitle" class="title"></h1>
+        <p id="mainDescription" class="main-description"></p>
+      </section>
+    </header>
+
+    <section class="middle-area">
+      <section class="traits card">
+        <h2 class="section-title">Info</h2>
+        <div id="traitsList" class="traits-list"></div>
+      </section>
+
+      <section class="image-one card">
+        <img id="imageOne" src="" alt="Profile image 1">
+      </section>
+    </section>
+
+    <section class="endorsement-area">
+      <div class="endorsement-grid">
+        <section class="image-two card">
+          <img id="imageTwo" src="" alt="Profile image 2">
+        </section>
+
+        <section class="reviews card">
+          <h2 class="section-title caps">ENDORSEMENT</h2>
+          <div id="reviewsList"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="friends card">
+      <h2 class="section-title">MEET THE DEBUGGING SQUAD</h2>
+      <div id="friendsRow" class="friends-row"></div>
+    </section>
+
+    <footer class="footer">
+      <p id="footerText"></p>
+    </footer>
+  </main>
+
+  <script src="profile.js"></script>
+</body>
+</html>

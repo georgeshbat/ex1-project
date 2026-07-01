@@ -1,0 +1,312 @@
+/*
+Submitted by:
+דניאל עיסא
+גורג שבאט
+
+Date:
+09.05.2026
+
+GitHub:
+GitHub:
+https://github.com/georgeshbat/ex1B-profile-json
+
+Description:
+This CSS file styles the dynamic profile page.
+It controls the layout, images, cards, reviews, profile links,
+and mobile responsive design.
+
+AI usage:
+AI was used to help organize the code and add explanatory comments.
+*/
+
+/* General page settings */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Bree Serif", serif;
+  background-image: url("/background.jpg");
+  background-repeat: repeat;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Main page container */
+.page {
+  width: 82%;
+  max-width: 980px;
+  margin: 24px auto;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.22);
+}
+
+/* Reusable card design */
+.card {
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Top profile area */
+.top-area {
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.banner {
+  height: 260px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.avatar {
+  position: absolute;
+  left: 26px;
+  top: 180px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 8px solid #fff;
+  object-fit: cover;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Main profile text */
+.intro {
+  margin: 120px 24px 0 24px;
+  padding: 18px 20px;
+}
+
+.title {
+  margin: 0 0 10px;
+  font-family: "Rammetto One", cursive;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.main-description {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Traits and first image section */
+.middle-area {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 22px;
+  padding: 18px 24px 24px;
+  align-items: start;
+}
+
+.section-title {
+  margin: 0 0 14px;
+  font-size: 1.3rem;
+}
+
+.traits {
+  padding: 18px;
+}
+
+.traits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trait-row {
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.trait-row h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.trait-row p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.image-one {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-one img {
+  max-height: 420px;
+  width: auto;
+}
+
+/* Reviews and second image section */
+.endorsement-area {
+  background-image: url("/clouds.webp");
+  background-repeat: repeat;
+  padding: 28px 24px;
+}
+
+.endorsement-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.image-two {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-two img {
+  max-height: 380px;
+  width: auto;
+}
+
+.reviews {
+  padding: 18px;
+}
+
+.caps {
+  text-transform: uppercase;
+}
+
+.quote {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-left: 8px solid #b7dff2;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.quote p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.quote hr {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.16);
+  margin: 10px 0;
+}
+
+.byline {
+  opacity: 0.85;
+}
+
+/* Other profiles section */
+.friends {
+  margin: 24px;
+  padding: 18px;
+}
+
+.friends-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.friends-row a {
+  display: block;
+}
+
+.friends-row img {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #fff;
+  padding: 6px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Footer */
+.footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 14px 0;
+  font-size: 0.95rem;
+}
+
+/* Remove only the main background image for myprofile */
+body.myprofile {
+  background-image: none;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 860px) {
+  .page {
+    width: 94%;
+  }
+
+  .banner {
+    height: 210px;
+  }
+
+  .avatar {
+    position: static;
+    margin: -55px auto 0 auto;
+    width: 110px;
+    height: 110px;
+  }
+
+  .intro {
+    margin: 18px;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .main-description {
+    font-size: 1rem;
+  }
+
+  .middle-area,
+  .endorsement-grid {
+    display: block;
+    padding: 18px;
+  }
+
+  .traits,
+  .image-one,
+  .image-two,
+  .reviews {
+    margin-bottom: 18px;
+  }
+
+  .image-one img,
+  .image-two img {
+    max-height: none;
+    width: 100%;
+  }
+
+  .friends {
+    margin: 18px;
+  }
+
+  .friends-row {
+    justify-content: center;
+  }
+}
